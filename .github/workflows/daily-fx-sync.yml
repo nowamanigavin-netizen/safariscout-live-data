@@ -1,0 +1,48 @@
+name: Daily USD/UGX FX Rates Sync
+
+on:
+  schedule:
+    # Runs daily at 05:00 UTC (08:00 EAT Kampala opening) at $0 cost on standard GitHub runners
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-fx-sync
+  cancel-in-progress: true
+
+jobs:
+  sync-fx:
+    name: Sync FX Rates & Roll 30-Day History
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Update FX Rates Snapshot
+        run: node scripts/sync-fx-rates.mjs
+
+      - name: Commit & Push to Cloudflare Workers / GitHub Live Data CDN
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+          if [ -n "$(git status --porcelain public/data/fx_rates.json 2>/dev/null)" ]; then
+            git add public/data/fx_rates.json
+            git commit -m "chore(fx): daily USD/UGX interbank snapshot sync [skip ci]"
+            git push origin HEAD:${{ github.ref }}
+            echo "Pushed FX rates update for Cloudflare Workers / GitHub Live Data CDN."
+          else
+            echo "FX rates unchanged; skipping commit."
+          fi
