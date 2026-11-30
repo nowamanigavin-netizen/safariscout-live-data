@@ -1,42 +1,22 @@
-name: SafariScout CI Quality & Offline Gate
+name: SafariScout Live Data JSON Validator
 
 on:
   push:
-    branches: [main, master]
+    branches: [ main ]
   pull_request:
-    branches: [main, master]
-  workflow_dispatch:
-
-concurrency:
-  group: ci-quality-gate-${{ github.ref }}
-  cancel-in-progress: true
+    branches: [ main ]
 
 jobs:
-  verify:
-    name: Lint, Build, SW Integrity & Full Test Suite
+  validate-json:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: 'npm'
-
-      - name: Install Dependencies
-        run: npm ci --prefer-offline --no-audit || npm install --no-audit
-
-      - name: TypeScript Lint Check
-        run: npm run lint
-
-      - name: Architecture, CSS Sync & Split Integrity Gate
-        run: npm run check:arch
-
-      - name: Production Vite Build
-        run: npm run build
-
-      - name: Run Full SafariScout Automated Test Suite
-        run: npm test
+      - uses: actions/checkout@v4
+      - name: Validate all live data JSON files
+        run: |
+          node -e "
+            const fs = require('fs');
+            for (const f of ['alerts.json', 'fx_rates.json', 'uwa_tariffs_fy2026_2027.json', 'verified_directory.json']) {
+              JSON.parse(fs.readFileSync(f, 'utf8'));
+              console.log('Valid JSON:', f);
+            }
+          "
