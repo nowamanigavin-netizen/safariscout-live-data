@@ -1,0 +1,112 @@
+{
+  "version": "2026-12-02",
+  "lastVerifiedDate": "2026-12-02",
+  "verifiedBadgeLabel": "Verified Dec 2026",
+  "supportEmail": "support@safariscoutug.com",
+  "adminWhatsapp": "256759180089",
+  "fx": {
+    "defaultUsdUgx": 4315,
+    "bureauCashRate": 4250,
+    "lodgePegRate": 4140,
+    "spreads": {
+      "interbank": 1.0,
+      "bureau": 0.9849,
+      "lodge": 0.9595
+    },
+    "referenceAuthority": "Bank of Uganda (BoU)",
+    "officialUrl": "https://bou.or.ug"
+  },
+  "uwa": {
+    "authority": "Uganda Wildlife Authority (UWA)",
+    "tollFree": "0800 100 960",
+    "tollFreeTel": "0800100960",
+    "hqPrimary": "+256 414 355 000",
+    "hqPrimaryTel": "+256414355000",
+    "hqSecondary": "+256 312 355 000",
+    "hqSecondaryTel": "+256312355000",
+    "hqCombined": "+256 414 355 000 / +256 312 355 000",
+    "email": "reservations@wildlife.go.ug",
+    "officialUrl": "https://ugandawildlife.org",
+    "revisionDate2027": "2027-01-01",
+    "financialYear": "2026-2027",
+    "tariffs": {
+      "gorillaTracking": {
+        "fnr": 800,
+        "fr": 700,
+        "roa": 500,
+        "eacUgx": 300000
+      },
+      "gorillaHabituation": {
+        "before2027": { "fnr": 1500, "fr": 1000, "roa": 1000, "eacUgx": 750000 },
+        "from2027": { "fnr": 1800, "fr": 1600, "roa": 1000, "eacUgx": 750000 }
+      },
+      "chimpTrackingKibale": {
+        "before2027": { "fnr": 250, "fr": 200, "roa": 200, "eacUgx": 180000 },
+        "from2027": { "fnr": 300, "fr": 200, "roa": 100, "eacUgx": 180000 }
+      },
+      "chimpHabituation": {
+        "before2027": { "fnr": 300, "fr": 250, "roa": 250, "eacUgx": 250000 },
+        "from2027": { "fnr": 400, "fr": 300, "roa": 250, "eacUgx": 250000 }
+      },
+      "qenpLionTracking": {
+        "before2027": { "fnr": 200, "fr": 150, "roa": 150, "eacUgx": 200000 },
+        "from2027": { "fnr": 500, "fr": 300, "roa": 300, "eacUgx": 250000 }
+      },
+      "parkEntry": {
+        "categoryAPlusFnr": 45,
+        "categoryAFnr": 40,
+        "ugVehicleFeeUgx": 30000
+      }
+    }
+  },
+  "police": {
+    "touristPolice": {
+      "number": "0800 300 117",
+      "display": "0800 300 117 (Toll-Free UG)",
+      "tel": "0800300117"
+    },
+    "universal": "112",
+    "rapidResponse": "999",
+    "policeHqTollFree": "0800 199 399",
+    "trafficOpsTollFree": "0800 199 099"
+  },
+  "medical": {
+    "amref": "+254 20 699 2222",
+    "amrefAlt": "+254 709 962 811"
+  },
+  "fieldConstants": {
+    "porterAllowanceUsd": 20,
+    "rangerTipUsd": 15,
+    "driverTipUsd": 15,
+    "fuelFullRefillUgx": 452000,
+    "rolexMinUgx": 2500,
+    "rolexMaxUgx": 4000,
+    "cashArbitrageBaselineUsd": 900,
+    "partnerTierUsd": [49, 89, 99, 120]
+  },
+  "geography": {
+    "buhomaHq": {
+      "lat": -0.99830,
+      "lng": 29.61520,
+      "elevationM": 1450,
+      "utmZone": "35M",
+      "peakLabel": "2,607m (Rwamunyonyi Peak)",
+      "kihihiTransfer": "~45-60 min from Kihihi"
+    },
+    "katunguruGateQenp": {
+      "lat": -0.2185,
+      "lng": 29.9008,
+      "label": "Katunguru Gate (QENP)"
+    },
+    "paraaNorthJetty": {
+      "lat": 2.2905,
+      "lng": 31.5714,
+      "label": "Paraa North Jetty"
+    }
+  },
+  "disclaimers": {
+    "fieldAndMedical": "Field reference compiled from official UWA, MoH, BoU, WHO & Immigration publications; always verify live permit availability and entry rules on official government portals prior to travel. Medical triage is general first-aid guidance and does not replace professional emergency care.",
+    "documentLockerReminder": "Stored privately on-device only — export PDF/ICS backup before clearing browser cache.",
+    "wifiPreloadPrompt": "On Wi-Fi? Preload the 10-Park Offline Map before heading to the bush"
+  }
+}
