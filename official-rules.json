@@ -82,7 +82,7 @@
     "rolexMinUgx": 2500,
     "rolexMaxUgx": 4000,
     "cashArbitrageBaselineUsd": 900,
-    "partnerTierUsd": [49, 89, 99, 120]
+    "partnerTierUsd": [25, 59, 69, 89]
   },
   "geography": {
     "buhomaHq": {
