@@ -1,9 +1,9 @@
 {
   "version": "2026-12-02",
   "lastVerifiedDate": "2026-12-02",
+  "conciergeWhatsApp": "256759180089",
   "verifiedBadgeLabel": "Verified Dec 2026",
   "supportEmail": "support@safariscoutug.com",
-  "adminWhatsapp": "256759180089",
   "fx": {
     "defaultUsdUgx": 4315,
     "bureauCashRate": 4250,
@@ -81,8 +81,7 @@
     "fuelFullRefillUgx": 452000,
     "rolexMinUgx": 2500,
     "rolexMaxUgx": 4000,
-    "cashArbitrageBaselineUsd": 900,
-    "partnerTierUsd": [25, 59, 69, 89]
+    "cashArbitrageBaselineUsd": 900
   },
   "geography": {
     "buhomaHq": {
