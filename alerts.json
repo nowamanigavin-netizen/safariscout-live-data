@@ -1,8 +1,26 @@
 {
   "active": true,
   "activeAlert": true,
-  "severity": "info",
-  "title": "Uganda Health, Parks & Highway Status Verified",
-  "message": "All 10 UWA parks open, major safari highways passable, and Yellow Fever ICVP strongly recommended by WHO & Uganda MoH (not mandatory for Uganda entry per NCIC Oct 2026).",
-  "advisories": []
+  "severity": "warning",
+  "title": "Uganda Field Advisories (2026-12-03)",
+  "message": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda",
+  "advisories": [
+    {
+      "id": "uga-sync-2026-12-03",
+      "severity": "warning",
+      "title": "Uganda Field Advisories (2026-12-03)",
+      "message": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda"
+    }
+  ],
+  "lastChecked": "2026-12-03T06:16:26.282Z",
+  "last_updated": "2026-12-03T06:16:26.282Z",
+  "verifiedDate": "2026-12-03",
+  "expiresAt": "2026-12-10T06:16:40.453Z",
+  "bulletins": [
+    {
+      "category": "Health",
+      "severity": "warning",
+      "text": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda"
+    }
+  ]
 }
