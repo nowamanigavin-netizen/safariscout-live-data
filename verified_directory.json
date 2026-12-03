@@ -2,7 +2,6 @@
   "policy": "Official-Only Verified Sources",
   "version": "2026.11.18",
   "lastVerified": "2026-11-18",
-  "admin_whatsapp": "256759180089",
   "officialSources": {
     "uwa": {
       "name": "Uganda Wildlife Authority (UWA)",
@@ -394,60 +393,5 @@
         "secondaryUrl": "https://who.int"
       }
     }
-  },
-  "verifiedOperators": [
-    {
-      "id": "slot-1",
-      "cardId": "operator-card-4x4",
-      "slotNumber": 1,
-      "tier": "premier",
-      "featured": true,
-      "name": "Licensed 4x4 Safari Fleet Operator",
-      "logo": "https://github.com/nowamanigavin-netizen/safariscout-live-data/blob/main/logos/slot1.webp?raw=true",
-      "autoLicense": "UTB / AUTO Public Directory",
-      "specialty": "Vetted public transport provider • Main Hub: Kampala / Entebbe International Airport corridor. Custom pop-up roof 4x4 Cruisers and camper hire kits.",
-      "category": "car 4x4 selfdrive",
-      "whatsapp": "256787631366",
-      "website": "https://utb.go.ug",
-      "badgeText": "PUBLIC DIRECTORY • UTB/AUTO LISTED",
-      "slotLabel": "Slot 1 Occupied",
-      "ctaText": "Book Fleet via WhatsApp Desk ➔",
-      "status": "active",
-      "expiresAt": "2027-06-30"
-    },
-    {
-      "id": "slot-2",
-      "cardId": "operator-card-4",
-      "slotNumber": 2,
-      "name": "Certified Wilderness Driver-Guide",
-      "logo": "https://github.com/nowamanigavin-netizen/safariscout-live-data/blob/main/logos/slot2.webp?raw=true",
-      "autoLicense": "UTB / AUTO Public Directory",
-      "specialty": "Licensed park tracker • Sector: Primate Corridor Circuits (Bwindi, Kibale, Queen Elizabeth, Murchison loops). Expert navigation & permit handling.",
-      "category": "tracker primate gorilla car 4x4",
-      "whatsapp": "256743216614",
-      "website": "https://utb.go.ug",
-      "badgeText": "PUBLIC DIRECTORY • UTB/AUTO LISTED",
-      "slotLabel": "Slot 2 Occupied",
-      "ctaText": "Contact Guide via WhatsApp Desk ➔",
-      "status": "active",
-      "expiresAt": "2027-06-30"
-    },
-    {
-      "id": "slot-3",
-      "cardId": "operator-card-slot3",
-      "slotNumber": 3,
-      "name": "Feature Your 4×4 Fleet or Guiding Services Here",
-      "logo": "",
-      "autoLicense": "",
-      "specialty": "Target high-intent self-drive travelers planning custom wilderness safaris inside Uganda completely offline.",
-      "category": "car 4x4 lodge tracker vacant",
-      "whatsapp": "",
-      "website": "",
-      "badgeText": "VACANT AVAILABLE SLOT 3",
-      "slotLabel": "Vacant Slot 3",
-      "ctaText": "Apply to List Your Fleet ➔",
-      "status": "open",
-      "expiresAt": "2027-06-30"
-    }
-  ]
+  }
 }
