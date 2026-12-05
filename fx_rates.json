@@ -3,20 +3,20 @@
   "target": "UGX",
   "source": "Multi-Source Interbank Consensus (Open Exchange Rates Public Feed (open.er-api.com), curated against bou.or.ug)",
   "reference_authority": "https://bou.or.ug",
-  "updated_at": "2026-12-04T08:42:19.054Z",
-  "rate": 4116,
-  "usd_ugx": 4116,
+  "updated_at": "2026-12-05T04:57:29.418Z",
+  "rate": 4184,
+  "usd_ugx": 4184,
   "rates": {
-    "USD": 4116,
-    "EUR": 4454,
-    "GBP": 5339,
-    "RWF": 2.78
+    "USD": 4184,
+    "EUR": 4529,
+    "GBP": 5428,
+    "RWF": 2.82
   },
   "raw_rates": {
-    "UGX": 4116,
-    "EUR": 0.924132,
-    "GBP": 0.770898,
-    "RWF": 1482.223673
+    "UGX": 4184,
+    "EUR": 0.923803,
+    "GBP": 0.770747,
+    "RWF": 1483.977896
   },
   "spreads": {
     "interbank": 1,
@@ -26,153 +26,153 @@
   "history_30d": [
     {
       "day": 1,
-      "date": "2026-10-24",
-      "rate": 4119
-    },
-    {
-      "day": 2,
       "date": "2026-10-25",
       "rate": 4114
     },
     {
-      "day": 3,
+      "day": 2,
       "date": "2026-10-26",
       "rate": 4121
     },
     {
-      "day": 4,
+      "day": 3,
       "date": "2026-10-27",
       "rate": 4129
     },
     {
-      "day": 5,
+      "day": 4,
       "date": "2026-10-28",
       "rate": 4136
     },
     {
-      "day": 6,
+      "day": 5,
       "date": "2026-10-29",
       "rate": 4142
     },
     {
-      "day": 7,
+      "day": 6,
       "date": "2026-10-30",
       "rate": 4138
     },
     {
-      "day": 8,
+      "day": 7,
       "date": "2026-10-31",
       "rate": 4133
     },
     {
-      "day": 9,
+      "day": 8,
       "date": "2026-11-01",
       "rate": 4128
     },
     {
-      "day": 10,
+      "day": 9,
       "date": "2026-11-02",
       "rate": 4134
     },
     {
-      "day": 11,
+      "day": 10,
       "date": "2026-11-03",
       "rate": 4140
     },
     {
-      "day": 12,
+      "day": 11,
       "date": "2026-11-04",
       "rate": 4147
     },
     {
-      "day": 13,
+      "day": 12,
       "date": "2026-11-05",
       "rate": 4153
     },
     {
-      "day": 14,
+      "day": 13,
       "date": "2026-11-06",
       "rate": 4149
     },
     {
-      "day": 15,
+      "day": 14,
       "date": "2026-11-07",
       "rate": 4144
     },
     {
-      "day": 16,
+      "day": 15,
       "date": "2026-11-08",
       "rate": 4139
     },
     {
-      "day": 17,
+      "day": 16,
       "date": "2026-11-09",
       "rate": 4145
     },
     {
-      "day": 18,
+      "day": 17,
       "date": "2026-11-10",
       "rate": 4151
     },
     {
-      "day": 19,
+      "day": 18,
       "date": "2026-11-11",
       "rate": 4158
     },
     {
-      "day": 20,
+      "day": 19,
       "date": "2026-11-12",
       "rate": 4163
     },
     {
-      "day": 21,
+      "day": 20,
       "date": "2026-11-13",
       "rate": 4156
     },
     {
-      "day": 22,
+      "day": 21,
       "date": "2026-11-14",
       "rate": 4150
     },
     {
-      "day": 23,
+      "day": 22,
       "date": "2026-11-15",
       "rate": 4152
     },
     {
-      "day": 24,
+      "day": 23,
       "date": "2026-11-16",
       "rate": 4154
     },
     {
-      "day": 25,
+      "day": 24,
       "date": "2026-11-17",
       "rate": 4155
     },
     {
-      "day": 26,
+      "day": 25,
       "date": "2026-11-18",
       "rate": 4158
     },
     {
-      "day": 27,
+      "day": 26,
       "date": "2026-11-29",
       "rate": 4089
     },
     {
-      "day": 28,
+      "day": 27,
       "date": "2026-12-01",
       "rate": 4315
     },
     {
-      "day": 29,
+      "day": 28,
       "date": "2026-12-03",
       "rate": 4263
     },
     {
-      "day": 30,
+      "day": 29,
       "date": "2026-12-04",
       "rate": 4116
+    },
+    {
+      "day": 30,
+      "date": "2026-12-05",
+      "rate": 4184
     }
   ]
 }

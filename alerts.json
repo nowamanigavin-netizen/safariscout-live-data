@@ -2,20 +2,20 @@
   "active": true,
   "activeAlert": true,
   "severity": "warning",
-  "title": "Uganda Field Advisories (2026-12-04)",
+  "title": "Uganda Field Advisories (2026-12-05)",
   "message": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda",
   "advisories": [
     {
-      "id": "uga-sync-2026-12-04",
+      "id": "uga-sync-2026-12-05",
       "severity": "warning",
-      "title": "Uganda Field Advisories (2026-12-04)",
+      "title": "Uganda Field Advisories (2026-12-05)",
       "message": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda"
     }
   ],
-  "lastChecked": "2026-12-04T08:42:19.054Z",
-  "last_updated": "2026-12-04T08:42:19.054Z",
-  "verifiedDate": "2026-12-04",
-  "expiresAt": "2026-12-11T08:42:33.370Z",
+  "lastChecked": "2026-12-05T04:57:29.418Z",
+  "last_updated": "2026-12-05T04:57:29.418Z",
+  "verifiedDate": "2026-12-05",
+  "expiresAt": "2026-12-12T04:57:43.786Z",
   "bulletins": [
     {
       "category": "Health",
