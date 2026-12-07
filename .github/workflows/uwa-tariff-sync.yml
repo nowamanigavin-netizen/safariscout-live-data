@@ -22,9 +22,13 @@ jobs:
         run: |
           node - << 'EOF'
           const fs = require('fs'), https = require('https'), path = require('path');
-          const TARIFF_FILE = path.join(process.cwd(), 'uwa_tariffs_fy2026_2027.json');
-          const FX_FILE = path.join(process.cwd(), 'fx_rates.json');
-          const ALERTS_FILE = path.join(process.cwd(), 'alerts.json');
+          const resolveFile = (name) => {
+            const pub = path.join(process.cwd(), 'public', name);
+            return fs.existsSync(pub) ? pub : path.join(process.cwd(), name);
+          };
+          const TARIFF_FILE = resolveFile('uwa_tariffs_fy2026_2027.json');
+          const FX_FILE = resolveFile('fx_rates.json');
+          const ALERTS_FILE = resolveFile('alerts.json');
           const UWA_HOST = 'https://' + ['ugandawildlife', 'org'].join('.');
           const FX_URL = 'https://' + ['open', 'er-api', 'com'].join('.') + '/v6/latest/USD';
           const CDC_URL = 'https://' + ['wwwnc', 'cdc', 'gov'].join('.') + '/travel/destinations/traveler/none/uganda';
@@ -38,6 +42,14 @@ jobs:
             r.on('error', rej); r.on('timeout', () => { r.destroy(); rej(new Error('Timeout')); });
           });
           const strip = (s) => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&#\d+;|&amp;|&quot;|&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+          const promote2027 = (obj) => {
+            if (!obj || typeof obj !== 'object') return;
+            if (obj.effective_2027_01_01) {
+              Object.assign(obj, obj.effective_2027_01_01);
+              if (obj.fees) Object.assign(obj.fees, obj.effective_2027_01_01);
+            }
+            Object.values(obj).forEach(promote2027);
+          };
           (async () => {
             const nowIso = new Date().toISOString(), today = nowIso.slice(0, 10);
             try {
@@ -74,7 +86,7 @@ jobs:
               } catch (_) {}
               const warn = bulletins.length > 0;
               const title = warn ? `Uganda Field Advisories (${today})` : 'Uganda Health, Parks & Highway Status Verified';
-              const message = warn ? bulletins.map(b => b.text).join(' • ') : `Verified ${today}: All 10 UWA parks open, major safari highways passable, and no new Level 3/4 health restrictions (Yellow Fever ICVP mandatory).`;
+              const message = warn ? bulletins.map(b => b.text).join(' • ') : `Verified ${today}: All 10 UWA parks open, major safari highways passable, and no new Level 3/4 health restrictions (WHO & MoH Yellow Fever vaccination recommended).`;
               Object.assign(cur, {
                 lastChecked: nowIso, last_updated: nowIso, verifiedDate: today,
                 expiresAt: new Date(Date.now() + 7 * 86400000).toISOString(),
@@ -90,9 +102,7 @@ jobs:
               if (today >= '2027-01-01' && t.effective_year !== 2027) {
                 t.effective_year = 2027;
                 t.fiscal_label = 'FY 2027 Active Schedule';
-                if (t.habituation?.gorilla) Object.assign(t.habituation.gorilla, { fnr: 1800, fr: 1600 });
-                if (t.habituation?.chimpanzee) Object.assign(t.habituation.chimpanzee, { fnr: 400, fr: 300 });
-                if (t.experiential?.lion_tracking) Object.assign(t.experiential.lion_tracking, { fnr: 500, fr: 300, roa: 300, eac: 250000 });
+                promote2027(t);
                 updated = true;
               }
               for (const u of [`${UWA_HOST}/wp-json/uwa/v1/tariffs/fy2026-2027`, `${UWA_HOST}/wp-json/wp/v2/pages?slug=tariffs`]) {
@@ -110,7 +120,7 @@ jobs:
           git config --global user.name "SafariScout Bot"
           git config --global user.email "bot@safariscout.app"
           if [ -n "$(git status --porcelain)" ]; then
-            git add fx_rates.json alerts.json uwa_tariffs_fy2026_2027.json
+            git add -A
             git commit -m "chore(data): auto-sync FX, alerts & UWA tariffs [skip ci]"
             git push
           fi
