@@ -104,8 +104,8 @@
     }
   },
   "disclaimers": {
-    "fieldAndMedical": "Field reference compiled from official UWA, MoH, BoU, WHO & Immigration publications; always verify live permit availability and entry rules on official government portals prior to travel. Medical triage is general first-aid guidance and does not replace professional emergency care.",
-    "documentLockerReminder": "Stored privately on-device only — export PDF/ICS backup before clearing browser cache.",
-    "wifiPreloadPrompt": "On Wi-Fi? Preload the 10-Park Offline Map before heading to the bush"
+    "fieldAndMedical": "Field reference compiled from official UWA, MoH, BoU, WHO & Immigration publications; always verify live permit availability and entry rules on official government portals prior to travel. Medical info is general first-aid guidance and does not replace professional emergency care.",
+    "documentLockerReminder": "Saved privately on your phone only — download a PDF or calendar backup before clearing your browser data.",
+    "wifiPreloadPrompt": "On Wi-Fi? Download the 10-Park Offline Map before heading to the bush"
   }
 }
