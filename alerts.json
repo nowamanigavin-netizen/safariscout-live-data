@@ -1,26 +1,20 @@
 {
   "active": true,
   "activeAlert": true,
-  "severity": "warning",
-  "title": "Uganda Field Advisories (2026-12-08)",
-  "message": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda",
+  "severity": "info",
+  "title": "Uganda Health, Parks & Highway Status Verified",
+  "message": "Verified 2026-12-08: All 10 UWA parks open, major safari highways passable, and no new Level 3/4 health restrictions (WHO & MoH Yellow Fever vaccination recommended).",
   "advisories": [
     {
       "id": "uga-sync-2026-12-08",
-      "severity": "warning",
-      "title": "Uganda Field Advisories (2026-12-08)",
-      "message": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda"
+      "severity": "info",
+      "title": "Uganda Health, Parks & Highway Status Verified",
+      "message": "Verified 2026-12-08: All 10 UWA parks open, major safari highways passable, and no new Level 3/4 health restrictions (WHO & MoH Yellow Fever vaccination recommended)."
     }
   ],
-  "lastChecked": "2026-12-08T10:47:33.967Z",
-  "last_updated": "2026-12-08T10:47:33.967Z",
+  "lastChecked": "2026-12-08T11:01:35.203Z",
+  "last_updated": "2026-12-08T11:01:35.203Z",
   "verifiedDate": "2026-12-08",
-  "expiresAt": "2026-12-15T10:47:48.768Z",
-  "bulletins": [
-    {
-      "category": "Health",
-      "severity": "warning",
-      "text": "Health Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda"
-    }
-  ]
+  "expiresAt": "2026-12-15T11:01:50.415Z",
+  "bulletins": []
 }
