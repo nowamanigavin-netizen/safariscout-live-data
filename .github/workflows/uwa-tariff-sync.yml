@@ -72,8 +72,11 @@ jobs:
               const cur = fs.existsSync(ALERTS_FILE) ? JSON.parse(fs.readFileSync(ALERTS_FILE, 'utf8')) : {}, bulletins = [];
               try {
                 const cdc = await fetchText(CDC_URL);
-                const hm = [...cdc.matchAll(/Travel Health Notices[\s\S]{0,1200}?<a[^>]*>([^<]{8,120})<\/a>/gi)].map(m => strip(m[1])).filter(t => /Level\s*[1-4]\s*[-–:]/i.test(t));
-                if (hm.length) bulletins.push({ category: 'Health', severity: 'warning', text: `Health Notice: ${hm[0]}` });
+                const hm = [...cdc.matchAll(/Travel Health Notices[\s\S]{0,1200}?<a[^>]*>([^<]{8,120})<\/a>/gi)].map(m => strip(m[1])).filter(t => /Level\s*[1-4]|Outbreak|Mpox|Ebola|Marburg|Yellow Fever|Cholera/i.test(t));
+                if (hm.length) {
+                  const extra = /Ebola/i.test(hm[0]) ? " (Uganda's local outbreak declared over by WHO Aug 2026; Entebbe arrival locator form & standard port screening active)." : '.';
+                  bulletins.push({ category: 'Health', severity: 'warning', text: `CDC Notice: ${hm[0]}${extra}` });
+                }
               } catch (_) {}
               try {
                 const posts = JSON.parse(await fetchText(`${UWA_HOST}/wp-json/wp/v2/posts?per_page=5`));
