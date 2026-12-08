@@ -17,7 +17,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
       - name: Sync FX, Alerts & Tariffs
         run: |
           node - << 'EOF'
@@ -29,6 +29,7 @@ jobs:
           const TARIFF_FILE = resolveFile('uwa_tariffs_fy2026_2027.json');
           const FX_FILE = resolveFile('fx_rates.json');
           const ALERTS_FILE = resolveFile('alerts.json');
+          const DAILY_FILE = resolveFile('daily_advisory.json');
           const UWA_HOST = 'https://' + ['ugandawildlife', 'org'].join('.');
           const FX_URL = 'https://' + ['open', 'er-api', 'com'].join('.') + '/v6/latest/USD';
           const CDC_URL = 'https://' + ['wwwnc', 'cdc', 'gov'].join('.') + '/travel/destinations/traveler/none/uganda';
@@ -95,6 +96,16 @@ jobs:
                 advisories: [{ id: `uga-sync-${today}`, severity: warn ? 'warning' : 'info', title, message }]
               });
               fs.writeFileSync(ALERTS_FILE, JSON.stringify(cur, null, 2) + '\n');
+              if (fs.existsSync(DAILY_FILE)) {
+                const daily = JSON.parse(fs.readFileSync(DAILY_FILE, 'utf8'));
+                Object.assign(daily, {
+                  updated_at: nowIso,
+                  headline: warn ? `Uganda Field Advisories (${today})` : 'Welcome! All 10 Uganda National Parks open • Standard UWA & MoH protocols active',
+                  summary: warn ? bulletins.map(b => b.text).join(' • ') : 'No active WHO Disease Outbreak News or UNRA travel disruption alerts reported for Uganda. WHO/MoH Yellow Fever vaccination recommended (not mandatory for entry per Uganda Immigration NCIC notice) and cashless UWA park gate protocols apply.',
+                  severity: warn ? 'warning' : 'info'
+                });
+                fs.writeFileSync(DAILY_FILE, JSON.stringify(daily, null, 2) + '\n');
+              }
             } catch (e) { console.warn('Alerts skipped:', e.message); }
             if (fs.existsSync(TARIFF_FILE)) {
               const t = JSON.parse(fs.readFileSync(TARIFF_FILE, 'utf8'));
