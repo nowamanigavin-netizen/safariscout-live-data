@@ -1,16 +1,15 @@
 {
   "version": "2026-12-02",
   "lastVerifiedDate": "2026-12-02",
-  "conciergeWhatsApp": "256759180089",
-  "verifiedBadgeLabel": "Verified Dec 2026",
+  "verifiedBadgeLabel": "Checked Dec 2026",
   "supportEmail": "support@safariscoutug.com",
   "fx": {
-    "defaultUsdUgx": 4315,
-    "bureauCashRate": 4250,
-    "lodgePegRate": 4140,
+    "defaultUsdUgx": 4140,
+    "bureauCashRate": 4078,
+    "lodgePegRate": 3972,
     "spreads": {
-      "interbank": 1.0,
-      "bureau": 0.9849,
+      "interbank": 1,
+      "bureau": 0.985,
       "lodge": 0.9595
     },
     "referenceAuthority": "Bank of Uganda (BoU)",
@@ -37,20 +36,60 @@
         "eacUgx": 300000
       },
       "gorillaHabituation": {
-        "before2027": { "fnr": 1500, "fr": 1000, "roa": 1000, "eacUgx": 750000 },
-        "from2027": { "fnr": 1800, "fr": 1600, "roa": 1000, "eacUgx": 750000 }
+        "before2027": {
+          "fnr": 1500,
+          "fr": 1000,
+          "roa": 1000,
+          "eacUgx": 750000
+        },
+        "from2027": {
+          "fnr": 1800,
+          "fr": 1600,
+          "roa": 1000,
+          "eacUgx": 750000
+        }
       },
       "chimpTrackingKibale": {
-        "before2027": { "fnr": 250, "fr": 200, "roa": 200, "eacUgx": 180000 },
-        "from2027": { "fnr": 300, "fr": 200, "roa": 100, "eacUgx": 180000 }
+        "before2027": {
+          "fnr": 250,
+          "fr": 200,
+          "roa": 200,
+          "eacUgx": 180000
+        },
+        "from2027": {
+          "fnr": 300,
+          "fr": 200,
+          "roa": 100,
+          "eacUgx": 180000
+        }
       },
       "chimpHabituation": {
-        "before2027": { "fnr": 300, "fr": 250, "roa": 250, "eacUgx": 250000 },
-        "from2027": { "fnr": 400, "fr": 300, "roa": 250, "eacUgx": 250000 }
+        "before2027": {
+          "fnr": 300,
+          "fr": 250,
+          "roa": 250,
+          "eacUgx": 250000
+        },
+        "from2027": {
+          "fnr": 400,
+          "fr": 300,
+          "roa": 250,
+          "eacUgx": 250000
+        }
       },
       "qenpLionTracking": {
-        "before2027": { "fnr": 200, "fr": 150, "roa": 150, "eacUgx": 200000 },
-        "from2027": { "fnr": 500, "fr": 300, "roa": 300, "eacUgx": 250000 }
+        "before2027": {
+          "fnr": 200,
+          "fr": 150,
+          "roa": 150,
+          "eacUgx": 200000
+        },
+        "from2027": {
+          "fnr": 500,
+          "fr": 300,
+          "roa": 300,
+          "eacUgx": 250000
+        }
       },
       "parkEntry": {
         "categoryAPlusFnr": 45,
@@ -85,8 +124,8 @@
   },
   "geography": {
     "buhomaHq": {
-      "lat": -0.99830,
-      "lng": 29.61520,
+      "lat": -0.9983,
+      "lng": 29.6152,
       "elevationM": 1450,
       "utmZone": "35M",
       "peakLabel": "2,607m (Rwamunyonyi Peak)",
