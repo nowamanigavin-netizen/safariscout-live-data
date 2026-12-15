@@ -3,7 +3,7 @@
   "target": "UGX",
   "source": "Multi-Source Interbank Consensus (Open Exchange Rates Public Feed (open.er-api.com), curated against bou.or.ug)",
   "reference_authority": "https://bou.or.ug",
-  "updated_at": "2026-12-15T05:32:49.178Z",
+  "updated_at": "2026-12-15T05:36:58.179Z",
   "rate": 4148,
   "usd_ugx": 4148,
   "rates": {
