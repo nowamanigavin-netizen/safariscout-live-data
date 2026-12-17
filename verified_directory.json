@@ -1,5 +1,5 @@
 {
-  "policy": "Official-Only Verified Sources",
+  "policy": "Referenced Official Agency Sources",
   "version": "2026.11.18",
   "lastVerified": "2026-11-18",
   "officialSources": {
@@ -20,8 +20,8 @@
     "ucaa": {
       "name": "Uganda Civil Aviation Authority (UCAA)",
       "sourceAuthority": "Uganda Civil Aviation Authority (UCAA)",
-      "url": "https://ucaa.go.ug",
-      "officialUrl": "https://ucaa.go.ug",
+      "url": "https://caa.go.ug",
+      "officialUrl": "https://caa.go.ug",
       "lastVerified": "2026-11-18"
     },
     "bou": {
@@ -314,7 +314,7 @@
     }
   },
   "waterWildlifeSafety": {
-    "policy": "Official-Only Verified Sources",
+    "policy": "Referenced Official Agency Sources",
     "summary": "Nile crocodiles, hippos, and bilharzia (schistosomiasis) inhabit the River Nile, Kazinga Channel, and Lake Victoria shorelines, whereas high-altitude crater lakes (Lake Bunyonyi and Lake Mutanda) are free of crocodiles and hippos.",
     "lastVerified": "2026-11-18",
     "safeCraterLakes": [
