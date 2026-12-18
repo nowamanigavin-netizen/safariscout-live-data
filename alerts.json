@@ -1,26 +1,20 @@
 {
   "active": true,
   "activeAlert": true,
-  "severity": "warning",
-  "title": "Uganda Field Advisories (2026-12-17)",
-  "message": "CDC Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda (Uganda's local outbreak declared over by WHO Aug 2026; Entebbe arrival locator form & standard port screening active).",
+  "severity": "info",
+  "title": "Uganda Health, Parks & Highway Status Verified",
+  "message": "Verified 2026-12-18: All 10 UWA parks open, major safari highways passable, and no new Level 3/4 health restrictions (WHO & MoH Yellow Fever vaccination recommended).",
   "advisories": [
     {
-      "id": "uga-sync-2026-12-17",
-      "severity": "warning",
-      "title": "Uganda Field Advisories (2026-12-17)",
-      "message": "CDC Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda (Uganda's local outbreak declared over by WHO Aug 2026; Entebbe arrival locator form & standard port screening active)."
+      "id": "uga-sync-2026-12-18",
+      "severity": "info",
+      "title": "Uganda Health, Parks & Highway Status Verified",
+      "message": "Verified 2026-12-18: All 10 UWA parks open, major safari highways passable, and no new Level 3/4 health restrictions (WHO & MoH Yellow Fever vaccination recommended)."
     }
   ],
-  "lastChecked": "2026-12-17T04:40:32.875Z",
-  "last_updated": "2026-12-17T04:40:32.875Z",
-  "verifiedDate": "2026-12-17",
-  "expiresAt": "2026-12-24T04:40:47.544Z",
-  "bulletins": [
-    {
-      "category": "Health",
-      "severity": "warning",
-      "text": "CDC Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda (Uganda's local outbreak declared over by WHO Aug 2026; Entebbe arrival locator form & standard port screening active)."
-    }
-  ]
+  "lastChecked": "2026-12-18T04:42:49.910Z",
+  "last_updated": "2026-12-18T04:42:49.910Z",
+  "verifiedDate": "2026-12-18",
+  "expiresAt": "2026-12-25T04:43:16.639Z",
+  "bulletins": []
 }
