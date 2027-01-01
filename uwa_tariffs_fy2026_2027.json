@@ -9,7 +9,11 @@
   "policy_notes": {
     "upfront_payment": "100% upfront payment required; 7-day provisional hold suspended.",
     "low_season_discounts": {
-      "eligible_months": ["April", "May", "November"],
+      "eligible_months": [
+        "April",
+        "May",
+        "November"
+      ],
       "non_reschedulable": true,
       "gorilla_tracking": {
         "foreign_non_resident": 600,
@@ -36,8 +40,8 @@
       "east_african_community": 300000
     },
     "gorilla_habituation": {
-      "foreign_non_resident": 1500,
-      "foreign_resident": 1000,
+      "foreign_non_resident": 1800,
+      "foreign_resident": 1600,
       "rest_of_africa": 1000,
       "east_african_community": 750000,
       "effective_2027_01_01": {
@@ -49,9 +53,9 @@
     },
     "chimpanzee_tracking": {
       "kibale": {
-        "foreign_non_resident": 250,
+        "foreign_non_resident": 300,
         "foreign_resident": 200,
-        "rest_of_africa": 200,
+        "rest_of_africa": 100,
         "east_african_community": 180000,
         "effective_2027_01_01": {
           "foreign_non_resident": 300,
@@ -61,9 +65,9 @@
         }
       },
       "kyambura": {
-        "foreign_non_resident": 100,
-        "foreign_resident": 80,
-        "rest_of_africa": 80,
+        "foreign_non_resident": 200,
+        "foreign_resident": 150,
+        "rest_of_africa": 100,
         "east_african_community": 50000,
         "effective_2027_01_01": {
           "foreign_non_resident": 200,
@@ -74,8 +78,8 @@
       }
     },
     "chimpanzee_habituation": {
-      "foreign_non_resident": 300,
-      "foreign_resident": 250,
+      "foreign_non_resident": 400,
+      "foreign_resident": 300,
       "rest_of_africa": 250,
       "east_african_community": 250000,
       "effective_2027_01_01": {
@@ -87,10 +91,10 @@
     },
     "experimental_tourism_and_tracking": {
       "lion_tracking": {
-        "foreign_non_resident": 200,
-        "foreign_resident": 150,
-        "rest_of_africa": 150,
-        "east_african_community": 200000,
+        "foreign_non_resident": 500,
+        "foreign_resident": 300,
+        "rest_of_africa": 300,
+        "east_african_community": 250000,
         "effective_2027_01_01": {
           "foreign_non_resident": 500,
           "foreign_resident": 300,
@@ -110,7 +114,9 @@
         "rest_of_africa": 35,
         "east_african_community": 25000
       },
-      "parks": ["murchison_falls"]
+      "parks": [
+        "murchison_falls"
+      ]
     },
     "category_a": {
       "name": "Category A Parks",
@@ -215,15 +221,15 @@
         "lion_predator_tracking": {
           "name": "Lion & Predator Tracking (Kasenyi Plains)",
           "fees": {
-            "foreign_non_resident": 200,
-            "foreign_resident": 150,
-            "rest_of_africa": 150,
-            "east_african_community": 200000
+            "foreign_non_resident": 500,
+            "foreign_resident": 300,
+            "rest_of_africa": 300,
+            "east_african_community": 250000
           },
-          "foreign_non_resident": 200,
-          "foreign_resident": 150,
-          "rest_of_africa": 150,
-          "east_african_community": 200000,
+          "foreign_non_resident": 500,
+          "foreign_resident": 300,
+          "rest_of_africa": 300,
+          "east_african_community": 250000,
           "effective_2027_01_01": {
             "foreign_non_resident": 500,
             "foreign_resident": 300,
@@ -343,9 +349,9 @@
       "east_african_community": 20000,
       "primate_permits": {
         "chimpanzee_tracking": {
-          "foreign_non_resident": 250,
+          "foreign_non_resident": 300,
           "foreign_resident": 200,
-          "rest_of_africa": 200,
+          "rest_of_africa": 100,
           "east_african_community": 180000,
           "effective_2027_01_01": {
             "foreign_non_resident": 300,
@@ -355,8 +361,8 @@
           }
         },
         "chimpanzee_habituation": {
-          "foreign_non_resident": 300,
-          "foreign_resident": 250,
+          "foreign_non_resident": 400,
+          "foreign_resident": 300,
           "rest_of_africa": 250,
           "east_african_community": 250000,
           "effective_2027_01_01": {
@@ -391,8 +397,8 @@
           "east_african_community": 300000
         },
         "gorilla_habituation": {
-          "foreign_non_resident": 1500,
-          "foreign_resident": 1000,
+          "foreign_non_resident": 1800,
+          "foreign_resident": 1600,
           "rest_of_africa": 1000,
           "east_african_community": 750000,
           "effective_2027_01_01": {
@@ -506,8 +512,8 @@
     },
     "mountain_gorilla_habituation": {
       "activity": "Gorilla Habituation Experience (Rushaga Sector)",
-      "foreign_non_resident": 1500,
-      "foreign_resident": 1000,
+      "foreign_non_resident": 1800,
+      "foreign_resident": 1600,
       "rest_of_africa": 1000,
       "east_african_community": 750000,
       "effective_2027_01_01": {
@@ -526,9 +532,9 @@
     },
     "chimpanzee_tracking_kibale": {
       "activity": "Chimpanzee Tracking (Kibale Forest)",
-      "foreign_non_resident": 250,
+      "foreign_non_resident": 300,
       "foreign_resident": 200,
-      "rest_of_africa": 200,
+      "rest_of_africa": 100,
       "east_african_community": 180000,
       "effective_2027_01_01": {
         "foreign_non_resident": 300,
@@ -546,8 +552,8 @@
     },
     "chimpanzee_habituation_kibale": {
       "activity": "Chimpanzee Habituation Experience (Kibale Forest)",
-      "foreign_non_resident": 300,
-      "foreign_resident": 250,
+      "foreign_non_resident": 400,
+      "foreign_resident": 300,
       "rest_of_africa": 250,
       "east_african_community": 250000,
       "effective_2027_01_01": {
@@ -596,5 +602,8 @@
       "foreign_registered": 100,
       "uganda_eac_registered": 30000
     }
-  }
+  },
+  "effective_year": 2027,
+  "fiscal_label": "FY 2027 Active Schedule",
+  "last_synced": "2027-01-01T12:22:46.468Z"
 }
