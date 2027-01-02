@@ -2,20 +2,20 @@
   "active": true,
   "activeAlert": true,
   "severity": "warning",
-  "title": "Uganda Field Advisories (2027-01-01)",
+  "title": "Uganda Field Advisories (2027-01-02)",
   "message": "CDC Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda (Uganda's local outbreak declared over by WHO Aug 2026; Entebbe arrival locator form & standard port screening active).",
   "advisories": [
     {
-      "id": "uga-sync-2027-01-01",
+      "id": "uga-sync-2027-01-02",
       "severity": "warning",
-      "title": "Uganda Field Advisories (2027-01-01)",
+      "title": "Uganda Field Advisories (2027-01-02)",
       "message": "CDC Notice: Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda (Uganda's local outbreak declared over by WHO Aug 2026; Entebbe arrival locator form & standard port screening active)."
     }
   ],
-  "lastChecked": "2027-01-01T12:22:46.468Z",
-  "last_updated": "2027-01-01T12:22:46.468Z",
-  "verifiedDate": "2027-01-01",
-  "expiresAt": "2027-01-08T12:23:00.791Z",
+  "lastChecked": "2027-01-02T11:12:40.531Z",
+  "last_updated": "2027-01-02T11:12:40.531Z",
+  "verifiedDate": "2027-01-02",
+  "expiresAt": "2027-01-09T11:12:55.628Z",
   "bulletins": [
     {
       "category": "Health",
